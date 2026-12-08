@@ -1,0 +1,26 @@
+:root{--main:#17365d;--accent:#b8862b;--bg:#f6f5f1;--card:#fff;--text:#222;--muted:#666}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.draft{background:#fff3cd;color:#5c4400;text-align:center;padding:8px 16px;font-size:14px}
+header{background:var(--main);color:#fff;padding:20px 0 40px;border-bottom:5px solid var(--accent)}
+nav{display:flex;gap:20px;justify-content:flex-end;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.35;margin:28px 0 8px}
+h2{color:var(--main);border-left:5px solid var(--accent);padding-left:12px;margin-top:44px}
+.filters{display:flex;gap:10px;flex-wrap:wrap}
+input,select{font:inherit;padding:8px 10px;border:1px solid #bbb;border-radius:6px;background:#fff}
+input{flex:1;min-width:200px}
+#count{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid #e2e0d8;border-radius:10px;padding:18px;display:flex;flex-direction:column}
+.card h3{margin:0 0 4px;color:var(--main);font-size:19px}
+.meta{color:var(--muted);font-size:14px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.tag{background:#eaf0f7;color:var(--main);border-radius:20px;padding:1px 10px;font-size:13px}
+.links{margin-top:auto;display:flex;gap:14px;font-size:15px}
+.links a{color:var(--main);font-weight:700}
+.people{display:flex;gap:10px;flex-wrap:wrap}
+button{font:inherit;cursor:pointer;border:1px solid var(--main);background:#fff;color:var(--main);border-radius:6px;padding:8px 14px}
+footer{margin-top:48px;padding:20px 0;border-top:1px solid #ddd;color:var(--muted);font-size:14px}

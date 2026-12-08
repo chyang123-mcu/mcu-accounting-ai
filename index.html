@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>銘傳大學會計系 AI 成果展示平台（草案）</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="draft" id="draft">草案：尚未經系上正式發布，作品簡介與分類待作者確認。</div>
+<header>
+  <div class="wrap">
+    <nav><a href="#works">成果總覽</a><a href="#teachers">作者專區</a><a href="#join">投稿說明</a></nav>
+    <h1>銘傳大學會計系<br>AI 成果展示平台</h1>
+    <p>彙整會計教學、研究與實務的數位與 AI 成果。</p>
+  </div>
+</header>
+<main class="wrap">
+  <section id="works">
+    <h2>成果總覽</h2>
+    <div class="filters">
+      <input id="q" type="search" placeholder="搜尋作品、老師或工具" aria-label="搜尋">
+      <select id="field" aria-label="領域"><option value="">所有領域</option></select>
+      <select id="use" aria-label="用途"><option value="">所有用途</option></select>
+      <select id="teacher" aria-label="作者"><option value="">所有作者</option></select>
+    </div>
+    <p id="count" aria-live="polite"></p>
+    <div id="cards" class="grid"></div>
+  </section>
+  <section id="teachers">
+    <h2>作者專區</h2>
+    <p>點選姓名即可查看該作者的作品。</p>
+    <div id="people" class="people"></div>
+  </section>
+  <section id="join">
+    <h2>投稿說明</h2>
+    <p>請提供以下資料給平台管理者：</p>
+    <ol>
+      <li>作品名稱與一句話簡介</li>
+      <li>老師姓名、領域、用途、使用的 AI 工具</li>
+      <li>Repository 網址（需為公開），以及線上示範網址（如有）</li>
+    </ol>
+    <p>投稿前請確認：同意公開姓名與作品；不含學生個資、成績、企業機密、API 金鑰或密碼；引用的教材可以公開。</p>
+  </section>
+</main>
+<footer><div class="wrap">作品的著作權與授權條件，以各 Repository 的說明為準。</div></footer>
+<script src="projects.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
