@@ -20,7 +20,7 @@ input{flex:1;min-width:200px}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
 .tag{background:#eaf0f7;color:var(--main);border-radius:20px;padding:1px 10px;font-size:13px}
 .links{margin-top:auto;display:flex;gap:14px;font-size:15px}
-.links a{color:var(--main);font-weight:700}
+.links a{background:var(--main);color:#fff;font-weight:700;text-decoration:none;border-radius:6px;padding:6px 24px}
 .people{display:flex;gap:10px;flex-wrap:wrap}
 button{font:inherit;cursor:pointer;border:1px solid var(--main);background:#fff;color:var(--main);border-radius:6px;padding:8px 14px}
 footer{margin-top:48px;padding:20px 0;border-top:1px solid #ddd;color:var(--muted);font-size:14px}

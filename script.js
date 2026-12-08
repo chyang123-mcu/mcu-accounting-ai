@@ -15,10 +15,11 @@ function card(p) {
   const tags = el("div", "", "tags");
   tags.append(el("span", p.field, "tag"), el("span", p.use, "tag"));
   const links = el("div", "", "links");
-  for (const [url, label] of [[p.demo, "開啟網站 ↗"], [p.repo, "原始碼"]]) {
-    if (!/^https:\/\//.test(url)) continue;
-    const a = el("a", label);
+  const url = [p.demo, p.repo].find(u => /^https:\/\//.test(u));
+  if (url) {
+    const a = el("a", "開啟");
     a.href = url; a.target = "_blank"; a.rel = "noopener";
+    a.setAttribute("aria-label", `開啟 ${p.title}`);
     links.append(a);
   }
   if (!links.children.length) links.append(el("span", "連結待補", "meta"));
