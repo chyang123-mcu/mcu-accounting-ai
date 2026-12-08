@@ -8,7 +8,7 @@ const PROJECTS = [
     "summary": "會計營隊互動小遊戲，認識會計工作與 AI 的分工，案例資料皆為虛構。",
     "tools": "HTML、Apps Script",
     "repo": "https://github.com/chyang123-mcu/forensic_game",
-    "demo": "",
+    "demo": "https://chyang123-mcu.github.io/forensic_game/",
     "updated": "2026-12-07"
   },
   {
@@ -19,7 +19,7 @@ const PROJECTS = [
     "summary": "給沒學過會計的高中生：經營手搖飲小攤，認識會計觀念與職涯。",
     "tools": "HTML",
     "repo": "https://github.com/chyang123-mcu/high-school-camp",
-    "demo": "",
+    "demo": "https://chyang123-mcu.github.io/high-school-camp/",
     "updated": "2026-12-07"
   },
   {
@@ -30,7 +30,7 @@ const PROJECTS = [
     "summary": "進銷存、發票辨識與財務分析視覺化的課堂實作平台。",
     "tools": "HTML、JavaScript",
     "repo": "https://github.com/chyang123-mcu/finance-platform",
-    "demo": "",
+    "demo": "https://chyang123-mcu.github.io/finance-platform/",
     "updated": "2026-11-28"
   },
   {
@@ -41,7 +41,7 @@ const PROJECTS = [
     "summary": "IFRS S1/S2 趨勢、範疇一二三比較與永續財務化的互動專題網頁。",
     "tools": "HTML、Chart.js",
     "repo": "https://github.com/chyang123-mcu/ESG",
-    "demo": "",
+    "demo": "https://chyang123-mcu.github.io/ESG/",
     "updated": "2026-11-27"
   },
   {
@@ -63,7 +63,7 @@ const PROJECTS = [
     "summary": "資金與帳款指標看板，附 AI 秘書功能（需另設後端），數字為示範資料。",
     "tools": "HTML、Cloudflare Workers",
     "repo": "https://github.com/chyang123-mcu/financial-dashboard",
-    "demo": "",
+    "demo": "https://chyang123-mcu.github.io/financial-dashboard/",
     "updated": "2026-11-09"
   },
   {
@@ -74,7 +74,7 @@ const PROJECTS = [
     "summary": "會計系職涯領航看板的測試版本。",
     "tools": "HTML",
     "repo": "https://github.com/chyang123-mcu/MCU_SHEET_TEST",
-    "demo": "",
+    "demo": "https://chyang123-mcu.github.io/MCU_SHEET_TEST/",
     "updated": "2026-01-27"
   },
   {
@@ -85,7 +85,7 @@ const PROJECTS = [
     "summary": "特質分析、知識點與互動挑戰，學習紀錄可存到 Google Sheet。",
     "tools": "HTML、Google Sheet",
     "repo": "https://github.com/chyang123-mcu/MCU_Student_2",
-    "demo": "",
+    "demo": "https://chyang123-mcu.github.io/MCU_Student_2/",
     "updated": "2026-01-27"
   },
   {
@@ -96,7 +96,7 @@ const PROJECTS = [
     "summary": "介紹會計系特質配對、關鍵知識與職涯路徑。",
     "tools": "HTML",
     "repo": "https://github.com/chyang123-mcu/MCU_Student",
-    "demo": "",
+    "demo": "https://chyang123-mcu.github.io/MCU_Student/",
     "updated": "2026-01-27"
   },
   {
@@ -107,7 +107,7 @@ const PROJECTS = [
     "summary": "高中生互動學習：特質分析、職涯地圖、挑戰與筆記。",
     "tools": "HTML",
     "repo": "https://github.com/chyang123-mcu/MCU_Student_1",
-    "demo": "",
+    "demo": "https://chyang123-mcu.github.io/MCU_Student_1/",
     "updated": "2026-01-26"
   },
   {
@@ -118,7 +118,7 @@ const PROJECTS = [
     "summary": "匯入 PDF 財報，進行比率分析、互動演練與筆記。",
     "tools": "HTML、PDF.js",
     "repo": "https://github.com/chyang123-mcu/MCU-FA",
-    "demo": "",
+    "demo": "https://chyang123-mcu.github.io/MCU-FA/",
     "updated": "2026-01-06"
   },
   {
@@ -129,7 +129,7 @@ const PROJECTS = [
     "summary": "以《陸王》為案例的市場規模、MVP 實驗與轉向單頁課程。",
     "tools": "HTML",
     "repo": "https://github.com/chyang123-mcu/MCU-WORK",
-    "demo": "",
+    "demo": "https://chyang123-mcu.github.io/MCU-WORK/",
     "updated": "2026-01-06"
   }
 ];

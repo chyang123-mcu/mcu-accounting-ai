@@ -15,7 +15,7 @@ function card(p) {
   const tags = el("div", "", "tags");
   tags.append(el("span", p.field, "tag"), el("span", p.use, "tag"));
   const links = el("div", "", "links");
-  for (const [url, label] of [[p.repo, "Repository"], [p.demo, "線上示範"]]) {
+  for (const [url, label] of [[p.demo, "開啟網站 ↗"], [p.repo, "原始碼"]]) {
     if (!/^https:\/\//.test(url)) continue;
     const a = el("a", label);
     a.href = url; a.target = "_blank"; a.rel = "noopener";
