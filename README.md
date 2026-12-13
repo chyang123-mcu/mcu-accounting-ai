@@ -6,7 +6,13 @@
 - `index.html`：網頁
 - `style.css`：樣式
 - `script.js`：搜尋與篩選
-- `projects.js`：作品清單（新增作品只需改這個檔案）
+- `sheet.js`：作品清單來源的 Google 試算表 ID
+- `projects.js`：備份清單（試算表讀不到時才使用）
+
+## 新增或刪除作品
+打開 Google 試算表「作品」分頁：加一列＝新增作品，刪一列＝刪除作品，存檔後重新整理網站即可看到。
+欄位：作品名稱、作者、領域、用途、簡介、工具、Repo網址、示範網址、更新日期。網址請填 https:// 開頭，沒有就留空。
+更新日期可留空：網站會自動抓該作品 GitHub repo 最近一次更新的日期。
 
 ## 發布到 GitHub Pages
 1. 建立一個 Public Repository。
