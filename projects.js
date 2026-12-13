@@ -1,6 +1,17 @@
 // 備份清單：試算表讀不到時才會用到。平常新增、刪除作品請改 Google 試算表。
 const PROJECTS = [
   {
+    "title": "開店吧！小老闆的第一本帳",
+    "teacher": "chyang123-mcu",
+    "field": "會計入門",
+    "use": "教學教材",
+    "summary": "5 分鐘會計營隊小遊戲：經營手搖飲店第一個月，用帳本天平、AI 記帳與數據偵探題認識會計，附排行榜，資料皆為虛構。",
+    "tools": "HTML、Apps Script",
+    "repo": "https://github.com/chyang123-mcu/shop_game",
+    "demo": "https://chyang123-mcu.github.io/shop_game/",
+    "updated": "2026-12-13"
+  },
+  {
     "title": "懂數據的商業偵探",
     "teacher": "chyang123-mcu",
     "field": "數位與 AI",
