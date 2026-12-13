@@ -5,11 +5,11 @@ const PROJECTS = [
     "teacher": "chyang123-mcu",
     "field": "數位與 AI",
     "use": "教學教材",
-    "summary": "會計營隊互動小遊戲，認識會計工作與 AI 的分工，案例資料皆為虛構。",
+    "summary": "會計營隊互動小遊戲：AI 分工、抓出 AI 讀財報的錯、重複請款鑑識，以及含即時排行榜的限時挑戰，案例資料皆為虛構。",
     "tools": "HTML、Apps Script",
     "repo": "https://github.com/chyang123-mcu/forensic_game",
     "demo": "https://chyang123-mcu.github.io/forensic_game/",
-    "updated": "2026-12-07"
+    "updated": "2026-12-13"
   },
   {
     "title": "會計小店長",

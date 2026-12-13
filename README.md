@@ -17,3 +17,6 @@
 ## 上線前
 - 取得系上對使用名稱的同意，以及老師的公開同意。
 - 正式發布時，刪除 `index.html` 中的草案提示列。
+
+## 更新日期自動同步
+`.github/workflows/sync-updated.yml` 每 3 小時執行 `scripts/sync-updated.mjs`，依每件作品 repo 最後一次推送的時間（台北時間）更新 `projects.js` 的 `updated`，有變更就自動 commit。想立即同步，可到 Actions → 同步作品更新日期 → Run workflow。日期只會往後更新。
