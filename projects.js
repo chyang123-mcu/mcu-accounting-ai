@@ -1,4 +1,4 @@
-// 作品清單：teacher 為作者姓名；repo、demo 填 https:// 網址，沒有就留 ""。
+// 備份清單：試算表讀不到時才會用到。平常新增、刪除作品請改 Google 試算表。
 const PROJECTS = [
   {
     "title": "開店吧！小老闆的第一本帳",
