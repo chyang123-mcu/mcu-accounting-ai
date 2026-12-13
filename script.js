@@ -31,12 +31,14 @@ function parseCSV(text) {
 
 const normDate = s => {
   const m = /(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})/.exec(s || "");
-  return m ? `${m[1]}-${m[2].padStart(2, "0")}-${m[3].padStart(2, "0")}` : "";
+  if (m) return `${m[1]}-${m[2].padStart(2, "0")}-${m[3].padStart(2, "0")}`;
+  const u = /(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(s || "");
+  return u ? `${u[3]}-${u[1].padStart(2, "0")}-${u[2].padStart(2, "0")}` : "";
 };
 
 async function loadSheet() {
   if (!SHEET_ID) return null;
-  const url = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(SHEET_TAB)}`;
+  const url = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&gid=${SHEET_GID}`;
   const res = await fetch(url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const [head, ...rows] = parseCSV(await res.text());
