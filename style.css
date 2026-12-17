@@ -8,7 +8,7 @@ nav{display:flex;gap:20px;justify-content:flex-end;flex-wrap:wrap}
 nav a{color:#fff;text-decoration:none}
 .brand{display:flex;align-items:center;gap:20px;margin:28px 0 8px}
 .brand h1{margin:0}
-.logo{flex:none;width:104px;height:104px;background:#fff;border-radius:50%;padding:4px}
+.logo{flex:none;width:104px;height:104px;background:#fff;border-radius:50%}
 @media (max-width:480px){.brand{gap:14px}.logo{width:76px;height:76px}}
 h1{font-size:clamp(28px,5vw,42px);line-height:1.35;margin:28px 0 8px}
 h2{color:var(--main);border-left:5px solid var(--accent);padding-left:12px;margin-top:44px}
